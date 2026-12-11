@@ -1,0 +1,34 @@
+{
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "js": [
+                "script.js"
+            ],
+            "matches": [
+                "https://*.magister.net/*"
+            ],
+            "world": "MAIN"
+        },
+        {
+            "js": [
+                "check_settings.js"
+            ],
+            "matches": [
+                "https://*.magister.net/*"
+            ]
+        }
+    ],
+    "description": "Replaces the code for opening a new tab with displaying the URL in the corner",
+    "manifest_version": 3,
+    "name": "Magister Other Browser",
+    "permissions": [
+        "webNavigation",
+        "activeTab",
+        "scripting",
+        "storage"
+    ],
+    "version": "1.0"
+}

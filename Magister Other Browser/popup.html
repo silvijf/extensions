@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings for Magister Other Browser</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <div id="settings">
+        <div>
+            <label for="enable">Enable extension</label>
+            <input type="checkbox" id="enable" checked>
+        </div>
+        <div>
+            <label for="corner">Corner</label>
+            <select name="corner" id="corner">
+                <option value="bottom">Bottom left</option>
+                <option value="top">Top left</option>
+            </select>
+        </div>
+    </div>
+    <p id="refresh">Refresh</p>
+    <script src="popup.js"></script>
+</body>
+
+</html>
